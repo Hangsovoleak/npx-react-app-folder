@@ -2,8 +2,8 @@ import logo from './logo.svg';
 import './App.css';
 
 function App() {
-  return (
-    <div className="App">
+  return ( //return the JSX that defines the structure & content of the component
+    <div className="App">  //this is a JSX element that represents a div element with class name "App"
       <header className="App-header">
         <img src={logo} className="App-logo" alt="logo" />
         <p>
